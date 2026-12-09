@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">CLI Monitor v2 sanitized architecture</title>
+  <desc id="desc">Messages enter transport adapters, pass through a domain turn engine, and are executed by isolated CLI instances with session stores. A local control hub observes them through a protected gateway.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18352b" stroke-width="1" opacity=".5"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="560" fill="#07110e"/>
+  <rect width="1200" height="560" fill="url(#grid)"/>
+  <text x="58" y="60" fill="#d9fbe9" font-family="monospace" font-size="18" letter-spacing="4">LOCAL-FIRST CONTROL PLANE / SANITIZED VIEW</text>
+
+  <g font-family="monospace">
+    <rect x="58" y="112" width="220" height="152" rx="8" fill="#0b1b16" stroke="#2a5645"/>
+    <text x="82" y="145" fill="#68f7ad" font-size="14">01 / TRANSPORT</text>
+    <text x="82" y="184" fill="#f0f7f3" font-size="24">Discord</text>
+    <text x="82" y="218" fill="#f0f7f3" font-size="24">Telegram</text>
+    <text x="82" y="246" fill="#78988a" font-size="13">threads · topics · files</text>
+
+    <path d="M278 188 H350" stroke="#68f7ad" stroke-width="2" filter="url(#glow)"/>
+    <path d="M340 180 L350 188 L340 196" fill="none" stroke="#68f7ad" stroke-width="2"/>
+
+    <rect x="350" y="92" width="340" height="192" rx="8" fill="#10271f" stroke="#68f7ad" stroke-width="2"/>
+    <text x="376" y="127" fill="#68f7ad" font-size="14">02 / DOMAIN CORE</text>
+    <text x="376" y="169" fill="#ffffff" font-size="27">Turn engine</text>
+    <text x="376" y="205" fill="#a8c8b8" font-size="15">identity · FIFO queue · gate</text>
+    <text x="376" y="233" fill="#a8c8b8" font-size="15">attribution · completion · cleanup</text>
+    <rect x="376" y="252" width="286" height="5" fill="#68f7ad" opacity=".85"/>
+
+    <path d="M690 188 H762" stroke="#68f7ad" stroke-width="2" filter="url(#glow)"/>
+    <path d="M752 180 L762 188 L752 196" fill="none" stroke="#68f7ad" stroke-width="2"/>
+
+    <rect x="762" y="112" width="380" height="152" rx="8" fill="#0b1b16" stroke="#2a5645"/>
+    <text x="786" y="145" fill="#68f7ad" font-size="14">03 / ISOLATED INSTANCE</text>
+    <text x="786" y="184" fill="#f0f7f3" font-size="22">PTY + native CLI</text>
+    <text x="786" y="216" fill="#f0f7f3" font-size="22">session-store adapter</text>
+    <text x="786" y="246" fill="#78988a" font-size="13">7 target contracts</text>
+
+    <path d="M520 284 V344" stroke="#dba85b" stroke-width="2"/>
+    <path d="M512 334 L520 344 L528 334" fill="none" stroke="#dba85b" stroke-width="2"/>
+
+    <rect x="216" y="344" width="608" height="150" rx="8" fill="#161912" stroke="#725a2d"/>
+    <text x="244" y="380" fill="#f2ba64" font-size="14">04 / OPERATOR SURFACE</text>
+    <text x="244" y="420" fill="#fff8e9" font-size="25">Authenticated Control Hub</text>
+    <text x="244" y="453" fill="#c8b995" font-size="14">observe · takeover · schedule · allowlisted services</text>
+    <text x="244" y="478" fill="#756d59" font-size="12">loopback workers / same-origin gateway</text>
+
+    <rect x="862" y="344" width="280" height="150" rx="8" fill="#0b1b16" stroke="#2a5645"/>
+    <text x="888" y="380" fill="#68f7ad" font-size="14">EVIDENCE</text>
+    <text x="888" y="420" fill="#ffffff" font-size="29">402 / 402</text>
+    <text x="888" y="451" fill="#a8c8b8" font-size="14">automated tests passing</text>
+    <text x="888" y="478" fill="#68f7ad" font-size="14">0 dependency vulnerabilities</text>
+  </g>
+</svg>

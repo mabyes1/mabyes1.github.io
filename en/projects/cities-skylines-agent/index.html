@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Makes an AI agent a teammate in Cities: Skylines: a game mod serves a local HTTP API so the agent can read the city, lay roads, zone, set budgets and save. Forked from Sunwood-ai-labs’ open-source project; I added multiplayer sync, road and zoning rules, finance APIs, and a teammate rule that the AI only watches where a human is playing.">
+  
+  <link rel="canonical" href="https://mabyes1.github.io/en/projects/cities-skylines-agent">
+  <link rel="alternate" hreflang="zh-TW" href="https://mabyes1.github.io/projects/cities-skylines-agent">
+  <link rel="alternate" hreflang="x-default" href="https://mabyes1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cities: Skylines Agent Bridge | Ken Huang">
+  <meta property="og:description" content="Makes an AI agent a teammate in Cities: Skylines: a game mod serves a local HTTP API so the agent can read the city, lay roads, zone, set budgets and save. Forked from Sunwood-ai-labs’ open-source project; I added multiplayer sync, road and zoning rules, finance APIs, and a teammate rule that the AI only watches where a human is playing.">
+  <meta property="og:url" content="https://mabyes1.github.io/en/projects/cities-skylines-agent">
+  <meta property="og:image" content="https://mabyes1.github.io/og.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cities: Skylines Agent Bridge | Ken Huang">
+  <meta name="twitter:description" content="Makes an AI agent a teammate in Cities: Skylines: a game mod serves a local HTTP API so the agent can read the city, lay roads, zone, set budgets and save. Forked from Sunwood-ai-labs’ open-source project; I added multiplayer sync, road and zoning rules, finance APIs, and a teammate rule that the AI only watches where a human is playing.">
+  <meta name="twitter:image" content="https://mabyes1.github.io/og.png">
+  <title>Cities: Skylines Agent Bridge | Ken Huang</title>
+  <script>try{const s=localStorage.getItem('ken-theme');const d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch{}</script>
+  <script>(function(){var E=['term','8bit','16bit','24bit','32bit','64bit','gpu'],d=document.documentElement,i=5;try{var s=localStorage,q=new URLSearchParams(location.search).get('era');if(q!==null){var k=E.indexOf(q);if(k<0)k=q==='modern'?5:q==='beyond'?6:/^[0-6]$/.test(q)?+q:-1;if(k>=0){s.setItem('ken-era',k);sessionStorage.setItem('ken-era-lock','1')}}s.removeItem('ken-era-auto');var v=s.getItem('ken-era');i=v===null?0:+v;if(!(i>=0&&i<E.length))i=0;if(i===0&&!sessionStorage.getItem('ken-booted'))d.classList.add('era-booting');if(+s.getItem('ken-gpu-level')>0)d.classList.add('gpu-lite')}catch(e){i=5}d.dataset.era=E[i]})()</script>
+  <script src="/assets/eras.js" defer></script>
+</head>
+<body class="">
+  <div class="era-boot" aria-hidden="true" data-name="黃鵬展 Ken Huang" data-role="AI Application Engineer · Agent Platforms · Systems Integration"><pre></pre><p class="era-boot-skip"></p></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/en"><span class="brand-mark">KH</span><span class="brand-name">Ken Huang</span></a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="" href="/en">Resume</a>
+        <a class="active" href="/en/projects">Projects</a>
+        <a href="/resume-en.pdf">PDF</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-control" href="/projects/cities-skylines-agent" hreflang="zh-TW">中</a>
+        <button class="icon-control" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3a9 9 0 1 0 9 9c0-.47-.04-.93-.1-1.38A7 7 0 0 1 13.38 3.1C12.93 3.04 12.47 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+      </div>
+    </div>
+  </header><main id="main" class="project-detail-main">
+    <header class="project-hero shell"><a class="back-link" href="/en/projects">← All projects</a>
+      <div class="project-hero-grid"><div><p class="card-kicker"><span>Agents &amp; MCP</span></p><h1>Cities: Skylines Agent Bridge</h1><p class="project-lead">Makes an AI agent a teammate in Cities: Skylines: a game mod serves a local HTTP API so the agent can read the city, lay roads, zone, set budgets and save. Forked from Sunwood-ai-labs’ open-source project; I added multiplayer sync, road and zoning rules, finance APIs, and a teammate rule that the AI only watches where a human is playing.</p><div class="status-list"><span class="status-chip">Fork</span><span class="status-chip">Prototype</span></div><div class="hero-actions"><a class="button primary" href="https://github.com/Sunwood-ai-labs/cities-skylines1-agent-skill" target="_blank" rel="noreferrer">Original project ↗</a></div></div><div class="project-hero-side"><figure class="detail-media"><img class="" src="/images/cities-skylines-agent/api-console-zoning.webp" alt="The in-game API console and zones drawn by the agent" width="1600" height="900" fetchpriority="high"></figure><aside class="identity-card project-facts" aria-label="Project facts"><dl>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Category</dt><dd>Agents &amp; MCP</dd></div>
+        <div><dt>Stack</dt><dd><div class="tag-list"><span>C#</span><span>Unity / Mono mod</span><span>Harmony</span><span>Python</span><span>MCP</span><span>PowerShell</span></div></dd></div>
+      </dl></aside></div></div>
+      
+    </header>
+    <div class="shell case-study-grid"><nav class="case-nav" aria-label="On this page"><a href="#built">What I built</a><a href="#engineering">Engineering</a><a href="#role">Role &amp; AI</a><a href="#outcome">Outcome</a></nav><article class="case-study"><section id="built"><p class="eyebrow">What I built</p><h2>What I built</h2><ul class="bullets"><li>September: Epic-store detection, finance and service-budget APIs, CSM multiplayer sync, and operating rules for roads, frontage zoning, traffic and utilities, with an in-game screenshot workflow.</li><li>Teammate rules: the AI only observes where a human is playing, and stops after two or three steps without new information or progress.</li><li>An October MCP prototype (0.7.0): a stdio MCP server, the AI’s own off-screen camera, and a hot-swappable runtime DLL.</li></ul></section><section id="engineering"><p class="eyebrow">Engineering</p><h2>Problems I worked through</h2><ul class="bullets"><li>Multiplayer sync: whether the AI builds on the host or a client, both games must match and the cost is charged once—each operation carries an ID, retries reuse the same key, the other side confirms, and on error the client reloads the host’s world.</li><li>Never steal the player’s view: the AI looks through its own off-screen camera and leaves the player’s camera and tool alone.</li><li>No blind replays: timed-out changes are not retried automatically, and waiting uses signals with a per-frame budget of 16 commands or 2 ms so the game keeps its frame rate.</li></ul></section><section id="role"><p class="eyebrow">Role &amp; AI</p><h2>How I split the work with AI</h2><p>Codex wrote the code while I played alongside it in real cities to check the results. Most commits in the repository are the original author’s; my contribution is the parts listed here.</p></section><section id="outcome"><p class="eyebrow">Outcome</p><h2>Outcome</h2><p>The September version has the AI laying roads, zoning, bulldozing and setting budgets in real cities; the October MCP prototype has passed builds and offline tests only and is not yet verified in game. The original project is MIT-licensed; screenshots are from the commercial game Cities: Skylines.</p><div class="evidence-links"><a href="https://github.com/Sunwood-ai-labs/cities-skylines1-agent-skill" target="_blank" rel="noreferrer">Original project ↗</a></div></section></article></div>
+    <section class="shell gallery-section" aria-label="Screenshots"><div class="section-heading"><p class="eyebrow">Screens</p><h2>Screens</h2></div><div class="gallery"><figure class="shot"><a class="era-noup" href="/images/cities-skylines-agent/traffic-overlay.webp" data-lightbox><img src="/images/cities-skylines-agent/traffic-overlay-thumb.webp" alt="Traffic overlay with the API log, used by the agent to adjust roads." width="720" height="432" loading="lazy" decoding="async"></a><figcaption>Traffic overlay with the API log, used by the agent to adjust roads.</figcaption></figure><figure class="shot"><a class="era-noup" href="/images/cities-skylines-agent/bulldoze-zone-budget.webp" data-lightbox><img src="/images/cities-skylines-agent/bulldoze-zone-budget-thumb.webp" alt="The agent bulldozing, zoning and setting the water budget." width="720" height="405" loading="lazy" decoding="async"></a><figcaption>The agent bulldozing, zoning and setting the water budget.</figcaption></figure></div></section>
+    <section class="section section-tinted related-section"><div class="shell">
+      <div class="section-heading-row"><div class="section-heading"><p class="eyebrow">Keep reading</p><h2>More projects</h2></div><a class="inline-link" href="/en/projects">All 22 projects <span aria-hidden="true" class="arrow">→</span></a></div>
+      <div class="project-grid"><article class="project-card compact has-media" data-cat="agent">
+    <a href="/en/projects/paper2ai" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/paper2ai/ocr-proofing-thumb.webp" alt="" width="720" height="405" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>Agents &amp; MCP</span><span>2026</span></p>
+      <h3><a href="/en/projects/paper2ai">Paper2AI</a></h3>
+      <p class="card-summary">Started from a stack of health-report photos as a page-by-page transcription tool into Markdown with page numbers and source links, then grew into a scanning workspace with crop, flattening, AI OCR, side-by-side proofing, and PDF/Markdown export.</p>
+      <div class="status-list"><span class="status-chip">PWA</span><span class="status-chip">Private</span></div>
+      <div class="tag-list"><span>JavaScript</span><span>PWA</span><span>Node.js</span><span>Vision LLM</span></div>
+      <a class="inline-link" href="/en/projects/paper2ai">Details <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="agent">
+    <a href="/en/projects/pickpico" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/pickpico/car-headunit-thumb.webp" alt="" width="720" height="767" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>Agents &amp; MCP</span><span>2026</span></p>
+      <h3><a href="/en/projects/pickpico">PickPico</a></h3>
+      <p class="card-summary">Gives an AI agent eyes, app control, an on-device runtime, and a direct way to ask someone nearby for help through an Android phone. Started as a hackathon winner and grew into a daily tool with remote authorization, a mobile runtime, and connection recovery.</p>
+      <div class="status-list"><span class="status-chip">SITCON 2026 · 3rd Place</span><span class="status-chip">Team Project</span></div>
+      <div class="tag-list"><span>MCP</span><span>Android</span><span>Cloudflare Durable Objects</span><span>Cloudflare KV</span></div>
+      <a class="inline-link" href="/en/projects/pickpico">Details <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="agent">
+    <a href="/en/projects/cli-monitor-v2" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/cli-monitor-v2/architecture.svg" alt="" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>Agents &amp; MCP</span><span>2026</span></p>
+      <h3><a href="/en/projects/cli-monitor-v2">CLI Monitor v2</a></h3>
+      <p class="card-summary">The AI-coding control plane I use every day: Codex, Claude, OpenCode, PI, AGY and other AI CLIs wired into Web, Discord, and Telegram so I can watch, prompt, and recover them away from my desk.</p>
+      <div class="status-list"><span class="status-chip">Daily Use</span><span class="status-chip">Private</span></div>
+      <div class="tag-list"><span>TypeScript</span><span>Node.js</span><span>PTY</span><span>Discord</span></div>
+      <a class="inline-link" href="/en/projects/cli-monitor-v2">Details <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article></div>
+    </div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><p class="eyebrow">Contact</p><h2>If this fits your team, write to me directly.</h2></div><div class="contact-links"><a href="mailto:mabyes1@gmail.com">mabyes1@gmail.com</a><a href="https://www.linkedin.com/in/%E9%B5%AC%E5%B1%95-%E9%BB%83-7b164c4254/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/mabyes1" target="_blank" rel="noreferrer">GitHub</a></div></div></section>
+  </main><footer class="site-footer"><div class="shell"><span>© 2026 Ken Huang · 黃鵬展</span><span>@mabyes1</span></div></footer>
+  <script>
+    document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ken-theme',n)}catch{}}));
+    document.querySelectorAll('[data-filter-group]').forEach(g=>{const grid=document.querySelector(g.dataset.filterGroup);const cards=[...grid.querySelectorAll('[data-cat]')];g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const run=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.filter;cards.forEach(c=>{c.hidden=f!=='all'&&c.dataset.cat!==f})};if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return run();cards.forEach((c,i)=>c.style.viewTransitionName='card-'+i);document.startViewTransition(run).finished.finally(()=>cards.forEach(c=>c.style.viewTransitionName=''))}))});
+    (()=>{const nav=document.querySelector('.case-nav');if(!nav||!('IntersectionObserver'in window))return;const links=[...nav.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.hash==='#'+en.target.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});links.forEach(a=>{const s=document.getElementById(a.hash.slice(1));if(s)io.observe(s)})})();
+    (()=>{const links=[...document.querySelectorAll('[data-lightbox]')];if(!links.length)return;const d=document.createElement('dialog');d.className='lightbox era-noup';d.innerHTML='<figure><img alt=""><figcaption></figcaption></figure><p class="lightbox-count"></p>';document.body.append(d);const img=d.querySelector('img'),cap=d.querySelector('figcaption'),count=d.querySelector('.lightbox-count');let at=0;const show=i=>{at=(i+links.length)%links.length;const a=links[at];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.closest('figure').querySelector('figcaption')?.textContent||'';count.textContent=links.length>1?(at+1)+' / '+links.length:''};links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();show(i);d.showModal()}));d.addEventListener('click',()=>d.close());d.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')show(at+1);if(ev.key==='ArrowLeft')show(at-1)})})();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+  </script>
+</body>
+</html>

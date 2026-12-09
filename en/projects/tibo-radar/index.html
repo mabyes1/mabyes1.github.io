@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A radar pet that lives on the Windows desktop: it checks a chosen public X account on a schedule, and when a post mentions keywords such as reset, quota or usage limit it raises an alert, beeps and reads it aloud.">
+  
+  <link rel="canonical" href="https://mabyes1.github.io/en/projects/tibo-radar">
+  <link rel="alternate" hreflang="zh-TW" href="https://mabyes1.github.io/projects/tibo-radar">
+  <link rel="alternate" hreflang="x-default" href="https://mabyes1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tibo Radar | Ken Huang">
+  <meta property="og:description" content="A radar pet that lives on the Windows desktop: it checks a chosen public X account on a schedule, and when a post mentions keywords such as reset, quota or usage limit it raises an alert, beeps and reads it aloud.">
+  <meta property="og:url" content="https://mabyes1.github.io/en/projects/tibo-radar">
+  <meta property="og:image" content="https://mabyes1.github.io/og.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tibo Radar | Ken Huang">
+  <meta name="twitter:description" content="A radar pet that lives on the Windows desktop: it checks a chosen public X account on a schedule, and when a post mentions keywords such as reset, quota or usage limit it raises an alert, beeps and reads it aloud.">
+  <meta name="twitter:image" content="https://mabyes1.github.io/og.png">
+  <title>Tibo Radar | Ken Huang</title>
+  <script>try{const s=localStorage.getItem('ken-theme');const d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch{}</script>
+  <script>(function(){var E=['term','8bit','16bit','24bit','32bit','64bit','gpu'],d=document.documentElement,i=5;try{var s=localStorage,q=new URLSearchParams(location.search).get('era');if(q!==null){var k=E.indexOf(q);if(k<0)k=q==='modern'?5:q==='beyond'?6:/^[0-6]$/.test(q)?+q:-1;if(k>=0){s.setItem('ken-era',k);sessionStorage.setItem('ken-era-lock','1')}}s.removeItem('ken-era-auto');var v=s.getItem('ken-era');i=v===null?0:+v;if(!(i>=0&&i<E.length))i=0;if(i===0&&!sessionStorage.getItem('ken-booted'))d.classList.add('era-booting');if(+s.getItem('ken-gpu-level')>0)d.classList.add('gpu-lite')}catch(e){i=5}d.dataset.era=E[i]})()</script>
+  <script src="/assets/eras.js" defer></script>
+</head>
+<body class="">
+  <div class="era-boot" aria-hidden="true" data-name="黃鵬展 Ken Huang" data-role="AI Application Engineer · Agent Platforms · Systems Integration"><pre></pre><p class="era-boot-skip"></p></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/en"><span class="brand-mark">KH</span><span class="brand-name">Ken Huang</span></a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="" href="/en">Resume</a>
+        <a class="active" href="/en/projects">Projects</a>
+        <a href="/resume-en.pdf">PDF</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-control" href="/projects/tibo-radar" hreflang="zh-TW">中</a>
+        <button class="icon-control" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3a9 9 0 1 0 9 9c0-.47-.04-.93-.1-1.38A7 7 0 0 1 13.38 3.1C12.93 3.04 12.47 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+      </div>
+    </div>
+  </header><main id="main" class="project-detail-main">
+    <header class="project-hero shell"><a class="back-link" href="/en/projects">← All projects</a>
+      <div class="project-hero-grid"><div><p class="card-kicker"><span>Systems &amp; Devices</span></p><h1>Tibo Radar</h1><p class="project-lead">A radar pet that lives on the Windows desktop: it checks a chosen public X account on a schedule, and when a post mentions keywords such as reset, quota or usage limit it raises an alert, beeps and reads it aloud.</p><div class="status-list"><span class="status-chip">Daily Use</span><span class="status-chip">Desktop Pet</span></div></div><div class="project-hero-side"><figure class="detail-media"><img class="" src="/images/tibo-radar/states.webp" alt="Tibo’s idle, scanning and alert states" width="1600" height="800" fetchpriority="high"></figure><aside class="identity-card project-facts" aria-label="Project facts"><dl>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Category</dt><dd>Systems &amp; Devices</dd></div>
+        <div><dt>Stack</dt><dd><div class="tag-list"><span>Python</span><span>tkinter</span><span>FastAPI</span><span>httpx</span><span>Playwright</span><span>SQLite</span></div></dd></div>
+      </dl></aside></div></div>
+      
+    </header>
+    <div class="shell case-study-grid"><nav class="case-nav" aria-label="On this page"><a href="#built">What I built</a><a href="#engineering">Engineering</a><a href="#tradeoffs">Trade-offs</a><a href="#outcome">Outcome</a></nav><article class="case-study"><section id="built"><p class="eyebrow">What I built</p><h2>What I built</h2><ul class="bullets"><li>Up to 11 fetch sources tried in order—X API, fxtwitter, an anonymous Playwright browser, RSS, Nitter, RSSHub, syndication—with cool-down on HTTP 429.</li><li>SQLite de-duplication with 90 days of history; the first backfill stays quiet, and each round alerts at most once.</li><li>A tkinter pet with idle, scanning and alert states, plus a FastAPI dashboard listing only matching posts.</li></ul></section><section id="engineering"><p class="eyebrow">Engineering</p><h2>Problems I worked through</h2><ul class="bullets"><li>Public sources fail or rate-limit without warning, so fetching is a chain of interchangeable sources; when one breaks the next takes over and alerts keep coming.</li></ul></section><section id="tradeoffs"><p class="eyebrow">Trade-offs</p><h2>What testing made me change</h2><ul class="bullets"><li>The character is an original one generated with GPT, and the README records how the three state images were kept consistent. This is an unofficial personal tool and is not public.</li></ul></section><section id="outcome"><p class="eyebrow">Outcome</p><h2>Outcome</h2><p>Starts with Windows every day; begun in July 2026 and in steady use since September.</p></section></article></div>
+    <section class="shell gallery-section" aria-label="Screenshots"><div class="section-heading"><p class="eyebrow">Screens</p><h2>Screens</h2></div><div class="gallery"><figure class="shot"><a class="era-noup" href="/images/tibo-radar/dashboard.webp" data-lightbox><img src="/images/tibo-radar/dashboard-thumb.webp" alt="Dashboard: only public posts that match the keywords, with a scan-now button." width="720" height="506" loading="lazy" decoding="async"></a><figcaption>Dashboard: only public posts that match the keywords, with a scan-now button.</figcaption></figure></div></section>
+    <section class="section section-tinted related-section"><div class="shell">
+      <div class="section-heading-row"><div class="section-heading"><p class="eyebrow">Keep reading</p><h2>More projects</h2></div><a class="inline-link" href="/en/projects">All 22 projects <span aria-hidden="true" class="arrow">→</span></a></div>
+      <div class="project-grid"><article class="project-card compact" data-cat="systems">
+    
+    <div class="project-card-body">
+      <p class="card-kicker"><span>Systems &amp; Devices</span><span>2026</span></p>
+      <h3><a href="/en/projects/aerodoc">AeroDoc</a></h3>
+      <p class="card-summary">Turns any local folder into a lightweight document workspace: one desktop app reads Markdown, PDF, DOCX, XLSX, and CSV with search, notes, and light editing—files stay right where they are.</p>
+      <div class="status-list"><span class="status-chip">Open Source</span><span class="status-chip">MIT</span></div>
+      <div class="tag-list"><span>Tauri 2</span><span>Rust</span><span>React</span><span>TypeScript</span></div>
+      <a class="inline-link" href="/en/projects/aerodoc">Details <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="systems">
+    <a href="/en/projects/esp32-doorbell" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/esp32-doorbell/dashboard-thumb.webp" alt="" width="720" height="775" loading="lazy" decoding="async" style="object-position:50% 0%"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>Systems &amp; Devices</span><span>2026</span></p>
+      <h3><a href="/en/projects/esp32-doorbell">ESP32-S3 Doorbell</a></h3>
+      <p class="card-summary">An ESP32-S3 with a microphone at the front door recognises the doorbell on the board itself: it sends a Discord text alert first, then adds a photo from the outdoor camera. It also knows the garbage-truck tunes, controls a smart bulb, wakes the Home Assistant host over Wake-on-LAN, and updates over Wi-Fi—no PC or HA needed at runtime.</p>
+      <div class="status-list"><span class="status-chip">Daily Use</span><span class="status-chip">On-device Audio</span></div>
+      <div class="tag-list"><span>ESP32-S3</span><span>C++</span><span>ESP-IDF</span><span>PlatformIO</span></div>
+      <a class="inline-link" href="/en/projects/esp32-doorbell">Details <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="systems">
+    <a href="/en/projects/vibedeck" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/vibedeck/display-mode-thumb.webp" alt="" width="720" height="540" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>Systems &amp; Devices</span><span>2026</span></p>
+      <h3><a href="/en/projects/vibedeck">VibeDeck</a></h3>
+      <p class="card-summary">Turns spare phones, tablets, and e-readers into real Windows extended displays or crisp info decks—complete with system telemetry, AI-quota boards, and remote control from a phone.</p>
+      <div class="status-list"><span class="status-chip">Public Release</span></div>
+      <div class="tag-list"><span>C# / .NET 8</span><span>WebRTC</span><span>Virtual Display Driver</span><span>PWA</span></div>
+      <a class="inline-link" href="/en/projects/vibedeck">Details <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article></div>
+    </div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><p class="eyebrow">Contact</p><h2>If this fits your team, write to me directly.</h2></div><div class="contact-links"><a href="mailto:mabyes1@gmail.com">mabyes1@gmail.com</a><a href="https://www.linkedin.com/in/%E9%B5%AC%E5%B1%95-%E9%BB%83-7b164c4254/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/mabyes1" target="_blank" rel="noreferrer">GitHub</a></div></div></section>
+  </main><footer class="site-footer"><div class="shell"><span>© 2026 Ken Huang · 黃鵬展</span><span>@mabyes1</span></div></footer>
+  <script>
+    document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ken-theme',n)}catch{}}));
+    document.querySelectorAll('[data-filter-group]').forEach(g=>{const grid=document.querySelector(g.dataset.filterGroup);const cards=[...grid.querySelectorAll('[data-cat]')];g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const run=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.filter;cards.forEach(c=>{c.hidden=f!=='all'&&c.dataset.cat!==f})};if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return run();cards.forEach((c,i)=>c.style.viewTransitionName='card-'+i);document.startViewTransition(run).finished.finally(()=>cards.forEach(c=>c.style.viewTransitionName=''))}))});
+    (()=>{const nav=document.querySelector('.case-nav');if(!nav||!('IntersectionObserver'in window))return;const links=[...nav.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.hash==='#'+en.target.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});links.forEach(a=>{const s=document.getElementById(a.hash.slice(1));if(s)io.observe(s)})})();
+    (()=>{const links=[...document.querySelectorAll('[data-lightbox]')];if(!links.length)return;const d=document.createElement('dialog');d.className='lightbox era-noup';d.innerHTML='<figure><img alt=""><figcaption></figcaption></figure><p class="lightbox-count"></p>';document.body.append(d);const img=d.querySelector('img'),cap=d.querySelector('figcaption'),count=d.querySelector('.lightbox-count');let at=0;const show=i=>{at=(i+links.length)%links.length;const a=links[at];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.closest('figure').querySelector('figcaption')?.textContent||'';count.textContent=links.length>1?(at+1)+' / '+links.length:''};links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();show(i);d.showModal()}));d.addEventListener('click',()=>d.close());d.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')show(at+1);if(ev.key==='ArrowLeft')show(at-1)})})();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+  </script>
+</body>
+</html>

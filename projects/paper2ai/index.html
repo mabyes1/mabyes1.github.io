@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-TW" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="起點是一疊健檢報告照片：先做了一個逐頁轉寫成保留頁碼與來源的 Markdown 工具，後來整進文件掃描工作台，一路串起裁切、拉平、AI OCR、圖文對照校對跟 PDF／Markdown 匯出。">
+  
+  <link rel="canonical" href="https://mabyes1.github.io/projects/paper2ai">
+  <link rel="alternate" hreflang="en" href="https://mabyes1.github.io/en/projects/paper2ai">
+  <link rel="alternate" hreflang="x-default" href="https://mabyes1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paper2AI｜黃鵬展">
+  <meta property="og:description" content="起點是一疊健檢報告照片：先做了一個逐頁轉寫成保留頁碼與來源的 Markdown 工具，後來整進文件掃描工作台，一路串起裁切、拉平、AI OCR、圖文對照校對跟 PDF／Markdown 匯出。">
+  <meta property="og:url" content="https://mabyes1.github.io/projects/paper2ai">
+  <meta property="og:image" content="https://mabyes1.github.io/og.png">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Paper2AI｜黃鵬展">
+  <meta name="twitter:description" content="起點是一疊健檢報告照片：先做了一個逐頁轉寫成保留頁碼與來源的 Markdown 工具，後來整進文件掃描工作台，一路串起裁切、拉平、AI OCR、圖文對照校對跟 PDF／Markdown 匯出。">
+  <meta name="twitter:image" content="https://mabyes1.github.io/og.png">
+  <title>Paper2AI｜黃鵬展</title>
+  <script>try{const s=localStorage.getItem('ken-theme');const d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch{}</script>
+  <script>(function(){var E=['term','8bit','16bit','24bit','32bit','64bit','gpu'],d=document.documentElement,i=5;try{var s=localStorage,q=new URLSearchParams(location.search).get('era');if(q!==null){var k=E.indexOf(q);if(k<0)k=q==='modern'?5:q==='beyond'?6:/^[0-6]$/.test(q)?+q:-1;if(k>=0){s.setItem('ken-era',k);sessionStorage.setItem('ken-era-lock','1')}}s.removeItem('ken-era-auto');var v=s.getItem('ken-era');i=v===null?0:+v;if(!(i>=0&&i<E.length))i=0;if(i===0&&!sessionStorage.getItem('ken-booted'))d.classList.add('era-booting');if(+s.getItem('ken-gpu-level')>0)d.classList.add('gpu-lite')}catch(e){i=5}d.dataset.era=E[i]})()</script>
+  <script src="/assets/eras.js" defer></script>
+</head>
+<body class="">
+  <div class="era-boot" aria-hidden="true" data-name="黃鵬展 Ken Huang" data-role="AI 應用工程師 · Agent 平台 · 系統整合"><pre></pre><p class="era-boot-skip"></p></div>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><span class="brand-mark">KH</span><span class="brand-name">黃鵬展</span></a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a class="" href="/">履歷</a>
+        <a class="active" href="/projects">作品</a>
+        <a href="/resume-zh.pdf">PDF</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-control" href="/en/projects/paper2ai" hreflang="en">EN</a>
+        <button class="icon-control" type="button" data-theme-toggle aria-label="切換深色模式">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3a9 9 0 1 0 9 9c0-.47-.04-.93-.1-1.38A7 7 0 0 1 13.38 3.1C12.93 3.04 12.47 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+      </div>
+    </div>
+  </header><main id="main" class="project-detail-main">
+    <header class="project-hero shell"><a class="back-link" href="/projects">← 全部作品</a>
+      <div class="project-hero-grid"><div><p class="card-kicker"><span>AI Agent 與 MCP</span></p><h1>Paper2AI</h1><p class="project-lead">起點是一疊健檢報告照片：先做了一個逐頁轉寫成保留頁碼與來源的 Markdown 工具，後來整進文件掃描工作台，一路串起裁切、拉平、AI OCR、圖文對照校對跟 PDF／Markdown 匯出。</p><div class="status-list"><span class="status-chip">PWA</span><span class="status-chip">Private</span></div></div><div class="project-hero-side"><figure class="detail-media"><img class="" src="/images/paper2ai/ocr-proofing.webp" alt="整合版：左邊掃描頁、右邊 AI 轉出的 Markdown，邊看邊校對（範例文件）" width="1280" height="720" fetchpriority="high"></figure><aside class="identity-card project-facts" aria-label="作品資訊"><dl>
+        <div><dt>年份</dt><dd>2026</dd></div>
+        <div><dt>類別</dt><dd>AI Agent 與 MCP</dd></div>
+        <div><dt>技術</dt><dd><div class="tag-list"><span>JavaScript</span><span>PWA</span><span>Node.js</span><span>Vision LLM</span><span>OpenAI-compatible API</span></div></dd></div>
+      </dl></aside></div></div>
+      
+    </header>
+    <div class="shell case-study-grid"><nav class="case-nav" aria-label="本頁段落"><a href="#problem">Why</a><a href="#built">What I built</a><a href="#role">Role &amp; AI</a><a href="#tradeoffs">Trade-offs</a><a href="#outcome">Outcome</a></nav><article class="case-study"><section id="problem"><p class="eyebrow">Why</p><h2>為什麼做</h2><p>一次把幾十張文件照片全丟給 AI，很難檢查有沒有漏頁、順序亂掉或哪頁辨識出錯。必須先整好頁序再送讀，最後還要能對照原圖人工校對。</p></section><section id="built"><p class="eyebrow">What I built</p><h2>我做了什麼</h2><ul class="bullets"><li>批次選圖、拖曳排順序、放大檢視與逐頁轉寫，保留頁碼與來源檔名。</li><li>支援切換 Codex CLI 與 OpenAI-compatible Vision provider，每頁直接看處理狀態和實際 token 用量。</li><li>從獨立 PWA 整進掃描工作台後，OCR 完可以直接對照原圖改字再匯出。</li></ul></section><section id="role"><p class="eyebrow">Role &amp; AI</p><h2>我和 AI 怎麼分工</h2><p>從自己整理紙本報告的痛點出發，決定手機拍完接回電腦校對的動線，細節實作由 coding agents 接力迭代。</p></section><section id="tradeoffs"><p class="eyebrow">Trade-offs</p><h2>實測後推翻與取捨</h2><ul class="bullets"><li>最早先做了 Android 原型，後來改走共用 Web／PWA 介面，省下兩邊維護成本；相簿多選與單張快拍保持分開，留住整疊批次整理的順手度。</li><li>前端負責切頁、排序與圖文對照校對，實際 OCR 辨識可自由切換 Codex CLI 或各家 OpenAI-compatible Vision 模型。</li></ul></section><section id="outcome"><p class="eyebrow">Outcome</p><h2>成果</h2><p>已從單純的「照片轉 Markdown」小工具，整併成單一服務的掃描與校對工作台。</p></section></article></div>
+    <section class="shell gallery-section" aria-label="作品截圖"><div class="section-heading"><p class="eyebrow">Screens</p><h2>畫面</h2></div><div class="gallery"><figure class="shot tall"><a class="era-noup" href="/images/paper2ai/pwa-mobile.webp" data-lightbox><img src="/images/paper2ai/pwa-mobile-thumb.webp" alt="早期獨立 PWA：選圖、排頁序、逐頁轉寫。" width="720" height="1342" loading="lazy" decoding="async"></a><figcaption>早期獨立 PWA：選圖、排頁序、逐頁轉寫。</figcaption></figure></div></section>
+    <section class="section section-tinted related-section"><div class="shell">
+      <div class="section-heading-row"><div class="section-heading"><p class="eyebrow">Keep reading</p><h2>其他作品</h2></div><a class="inline-link" href="/projects">全部 22 個作品 <span aria-hidden="true" class="arrow">→</span></a></div>
+      <div class="project-grid"><article class="project-card compact has-media" data-cat="agent">
+    <a href="/projects/pickpico" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/pickpico/car-headunit-thumb.webp" alt="" width="720" height="767" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>AI Agent 與 MCP</span><span>2026</span></p>
+      <h3><a href="/projects/pickpico">PickPico</a></h3>
+      <p class="card-summary">讓 AI 透過手邊的 Android 手機看現場、操作 App、跑程式，需要人出手時就地向旁邊的人求助。最初是黑客松得獎作品，賽後繼續補上遠端授權、手機執行環境與斷線恢復，變成日常可用的手機工具。</p>
+      <div class="status-list"><span class="status-chip">SITCON 2026 · 3rd Place</span><span class="status-chip">Team Project</span></div>
+      <div class="tag-list"><span>MCP</span><span>Android</span><span>Cloudflare Durable Objects</span><span>Cloudflare KV</span></div>
+      <a class="inline-link" href="/projects/pickpico">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="agent">
+    <a href="/projects/cli-monitor-v2" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/cli-monitor-v2/architecture.svg" alt="" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>AI Agent 與 MCP</span><span>2026</span></p>
+      <h3><a href="/projects/cli-monitor-v2">CLI Monitor v2</a></h3>
+      <p class="card-summary">我每天在用的 AI coding 控制台：把 Codex、Claude、OpenCode、PI、AGY 等 AI CLI 統一接到 Web、Discord 和 Telegram，人不在電腦前也能看畫面、下指令、處理異常。</p>
+      <div class="status-list"><span class="status-chip">Daily Use</span><span class="status-chip">Private</span></div>
+      <div class="tag-list"><span>TypeScript</span><span>Node.js</span><span>PTY</span><span>Discord</span></div>
+      <a class="inline-link" href="/projects/cli-monitor-v2">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="agent">
+    <a href="/projects/webcoding-harness" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/webcoding-harness/cover-thumb.webp" alt="" width="720" height="405" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>AI Agent 與 MCP</span><span>2026</span></p>
+      <h3><a href="/projects/webcoding-harness">WebCoding Harness</a></h3>
+      <p class="card-summary">讓網頁版 ChatGPT、Gemini、Claude 直接在我自己的電腦上做事：讀寫檔案、跑指令、用 Git、操作瀏覽器。前身是我每天在用的 Python 版 coding-tools-mcp；12 月改用官方 MCP SDK 以 TypeScript 重寫，開源成每個人都能裝在自己電腦上的版本。</p>
+      <div class="status-list"><span class="status-chip">Open Source</span><span class="status-chip">Daily Use</span></div>
+      <div class="tag-list"><span>TypeScript</span><span>Node.js</span><span>MCP SDK</span><span>OAuth</span></div>
+      <a class="inline-link" href="/projects/webcoding-harness">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article></div>
+    </div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><p class="eyebrow">Contact</p><h2>如果這些經驗適合你的團隊，直接寫信給我。</h2></div><div class="contact-links"><a href="mailto:mabyes1@gmail.com">mabyes1@gmail.com</a><a href="https://www.linkedin.com/in/%E9%B5%AC%E5%B1%95-%E9%BB%83-7b164c4254/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/mabyes1" target="_blank" rel="noreferrer">GitHub</a></div></div></section>
+  </main><footer class="site-footer"><div class="shell"><span>© 2026 Ken Huang · 黃鵬展</span><span>@mabyes1</span></div></footer>
+  <script>
+    document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ken-theme',n)}catch{}}));
+    document.querySelectorAll('[data-filter-group]').forEach(g=>{const grid=document.querySelector(g.dataset.filterGroup);const cards=[...grid.querySelectorAll('[data-cat]')];g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const run=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.filter;cards.forEach(c=>{c.hidden=f!=='all'&&c.dataset.cat!==f})};if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return run();cards.forEach((c,i)=>c.style.viewTransitionName='card-'+i);document.startViewTransition(run).finished.finally(()=>cards.forEach(c=>c.style.viewTransitionName=''))}))});
+    (()=>{const nav=document.querySelector('.case-nav');if(!nav||!('IntersectionObserver'in window))return;const links=[...nav.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.hash==='#'+en.target.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});links.forEach(a=>{const s=document.getElementById(a.hash.slice(1));if(s)io.observe(s)})})();
+    (()=>{const links=[...document.querySelectorAll('[data-lightbox]')];if(!links.length)return;const d=document.createElement('dialog');d.className='lightbox era-noup';d.innerHTML='<figure><img alt=""><figcaption></figcaption></figure><p class="lightbox-count"></p>';document.body.append(d);const img=d.querySelector('img'),cap=d.querySelector('figcaption'),count=d.querySelector('.lightbox-count');let at=0;const show=i=>{at=(i+links.length)%links.length;const a=links[at];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.closest('figure').querySelector('figcaption')?.textContent||'';count.textContent=links.length>1?(at+1)+' / '+links.length:''};links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();show(i);d.showModal()}));d.addEventListener('click',()=>d.close());d.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')show(at+1);if(ev.key==='ArrowLeft')show(at-1)})})();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+  </script>
+</body>
+</html>

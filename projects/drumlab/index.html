@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-TW" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="自己練鼓用的練習台：先用 Demucs 拆出音軌、ADTOF 把鼓聲轉成 MIDI，再進瀏覽器邊打電子鼓邊逐小節記譜，最後匯出標準 MIDI。">
+  
+  <link rel="canonical" href="https://mabyes1.github.io/projects/drumlab">
+  <link rel="alternate" hreflang="en" href="https://mabyes1.github.io/en/projects/drumlab">
+  <link rel="alternate" hreflang="x-default" href="https://mabyes1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DrumLab &amp; music-sep｜黃鵬展">
+  <meta property="og:description" content="自己練鼓用的練習台：先用 Demucs 拆出音軌、ADTOF 把鼓聲轉成 MIDI，再進瀏覽器邊打電子鼓邊逐小節記譜，最後匯出標準 MIDI。">
+  <meta property="og:url" content="https://mabyes1.github.io/projects/drumlab">
+  <meta property="og:image" content="https://mabyes1.github.io/og.png">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DrumLab &amp; music-sep｜黃鵬展">
+  <meta name="twitter:description" content="自己練鼓用的練習台：先用 Demucs 拆出音軌、ADTOF 把鼓聲轉成 MIDI，再進瀏覽器邊打電子鼓邊逐小節記譜，最後匯出標準 MIDI。">
+  <meta name="twitter:image" content="https://mabyes1.github.io/og.png">
+  <title>DrumLab &amp; music-sep｜黃鵬展</title>
+  <script>try{const s=localStorage.getItem('ken-theme');const d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch{}</script>
+  <script>(function(){var E=['term','8bit','16bit','24bit','32bit','64bit','gpu'],d=document.documentElement,i=5;try{var s=localStorage,q=new URLSearchParams(location.search).get('era');if(q!==null){var k=E.indexOf(q);if(k<0)k=q==='modern'?5:q==='beyond'?6:/^[0-6]$/.test(q)?+q:-1;if(k>=0){s.setItem('ken-era',k);sessionStorage.setItem('ken-era-lock','1')}}s.removeItem('ken-era-auto');var v=s.getItem('ken-era');i=v===null?0:+v;if(!(i>=0&&i<E.length))i=0;if(i===0&&!sessionStorage.getItem('ken-booted'))d.classList.add('era-booting');if(+s.getItem('ken-gpu-level')>0)d.classList.add('gpu-lite')}catch(e){i=5}d.dataset.era=E[i]})()</script>
+  <script src="/assets/eras.js" defer></script>
+</head>
+<body class="">
+  <div class="era-boot" aria-hidden="true" data-name="黃鵬展 Ken Huang" data-role="AI 應用工程師 · Agent 平台 · 系統整合"><pre></pre><p class="era-boot-skip"></p></div>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><span class="brand-mark">KH</span><span class="brand-name">黃鵬展</span></a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a class="" href="/">履歷</a>
+        <a class="active" href="/projects">作品</a>
+        <a href="/resume-zh.pdf">PDF</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-control" href="/en/projects/drumlab" hreflang="en">EN</a>
+        <button class="icon-control" type="button" data-theme-toggle aria-label="切換深色模式">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3a9 9 0 1 0 9 9c0-.47-.04-.93-.1-1.38A7 7 0 0 1 13.38 3.1C12.93 3.04 12.47 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+      </div>
+    </div>
+  </header><main id="main" class="project-detail-main">
+    <header class="project-hero shell"><a class="back-link" href="/projects">← 全部作品</a>
+      <div class="project-hero-grid no-media"><div><p class="card-kicker"><span>模型訓練與評估</span></p><h1>DrumLab &amp; music-sep</h1><p class="project-lead">自己練鼓用的練習台：先用 Demucs 拆出音軌、ADTOF 把鼓聲轉成 MIDI，再進瀏覽器邊打電子鼓邊逐小節記譜，最後匯出標準 MIDI。</p><div class="status-list"><span class="status-chip">Audio ML</span><span class="status-chip">Daily Use</span></div></div><div class="project-hero-side"><aside class="identity-card project-facts" aria-label="作品資訊"><dl>
+        <div><dt>年份</dt><dd>2026</dd></div>
+        <div><dt>類別</dt><dd>模型訓練與評估</dd></div>
+        <div><dt>技術</dt><dd><div class="tag-list"><span>Python</span><span>PyTorch</span><span>Demucs</span><span>ADTOF</span><span>Beat This!</span><span>Web MIDI</span><span>JavaScript</span></div></dd></div>
+      </dl></aside></div></div>
+      
+    </header>
+    <div class="shell case-study-grid"><nav class="case-nav" aria-label="本頁段落"><a href="#problem">Why</a><a href="#built">What I built</a><a href="#role">Role &amp; AI</a><a href="#tradeoffs">Trade-offs</a><a href="#outcome">Outcome</a></nav><article class="case-study"><section id="problem"><p class="eyebrow">Why</p><h2>為什麼做</h2><p>練鼓時要能單獨聽鼓軌、記下自己打的拍點，還要能用跟著原曲自然變速的節拍練習。把模型抓出的拍點畫在畫面上，離「真的拿來順順練完一首歌」還差很遠。</p></section><section id="built"><p class="eyebrow">What I built</p><h2>我做了什麼</h2><ul class="bullets"><li>music-sep CLI：Demucs（htdemucs_ft，CUDA）分軌與 ADTOF 鼓譜轉寫。</li><li>DrumLab：96 小節專案每次編輯僅 20–55 ms；只綁 localhost 且寫入都檢查 Host 與 Origin，原始打擊保留成稽核軌跡。</li><li>sticky-click：用 Beat This! 抓強拍，再用節奏連續性追蹤濾掉過門假峰，做出會跟著真人演奏變速的節拍器。</li></ul></section><section id="role"><p class="eyebrow">Role &amp; AI</p><h2>我和 AI 怎麼分工</h2><p>自己就是重度使用者，直接坐上電子鼓打過、聽節拍有沒有跑掉，再和 coding agents 微調分軌、記譜和練習流程。</p></section><section id="tradeoffs"><p class="eyebrow">Trade-offs</p><h2>實測後推翻與取捨</h2><ul class="bullets"><li>分軌和轉譜直接借重現成開源模型，心力放在怎麼把輸出修成真正好練的譜面。</li><li>過門容易讓強拍偵測出現假峰，自適應節拍器用小節連續性拉穩它，效果最後都靠整首歌從頭聽到尾確認。</li></ul></section><section id="outcome"><p class="eyebrow">Outcome</p><h2>成果</h2><p>已成每天在用的個人分軌、鼓譜與 MIDI 工作流；會跟著曲子變速的 sticky-click 則作為獨立實驗工具，逐首依聽感調校。</p></section></article></div>
+    
+    <section class="section section-tinted related-section"><div class="shell">
+      <div class="section-heading-row"><div class="section-heading"><p class="eyebrow">Keep reading</p><h2>其他作品</h2></div><a class="inline-link" href="/projects">全部 22 個作品 <span aria-hidden="true" class="arrow">→</span></a></div>
+      <div class="project-grid"><article class="project-card compact has-media" data-cat="ml">
+    <a href="/projects/picocare" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/picocare/workbench-thumb.webp" alt="" width="720" height="880" loading="lazy" decoding="async" style="object-position:50% 0%"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>模型訓練與評估</span><span>2026</span></p>
+      <h3><a href="/projects/picocare">PicoCare · 本地判斷與關懷流程</a></h3>
+      <p class="card-summary">從「長輩沒打卡，關懷人員下一步該做什麼」出發，串起手機最小摘要、關懷工作台與本地判斷模型原型。實驗對照了自訓 LoRA 與現成小模型；只要線索不足，流程就直接交回給真人跟進。</p>
+      <div class="status-list"><span class="status-chip">LoRA Fine-tuning</span><span class="status-chip">Prototype</span></div>
+      <div class="tag-list"><span>PyTorch</span><span>LoRA</span><span>NVIDIA Nemotron</span><span>Calibration</span></div>
+      <a class="inline-link" href="/projects/picocare">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="ml">
+    <a href="/projects/rl-boss-agent" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/rl-boss-agent/live-kill.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>模型訓練與評估</span><span>2026</span></p>
+      <h3><a href="/projects/rl-boss-agent">強化學習 Boss 對戰 AI</a></h3>
+      <p class="card-summary">讓 AI 在原速《血源詛咒》實機挑戰科斯的孤兒：PPO 策略搭配快速反射與人工規則，保留版在實機打出 44 場 35 勝。之後繼續把觀測、規則與學習拆開實驗，研究怎麼把更多判斷交回模型自己學。</p>
+      <div class="status-list"><span class="status-chip">Reinforcement Learning</span><span class="status-chip">Live-tested</span></div>
+      <div class="tag-list"><span>Python</span><span>PyTorch</span><span>Stable-Baselines3</span><span>MaskablePPO</span></div>
+      <a class="inline-link" href="/projects/rl-boss-agent">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="systems">
+    <a href="/projects/vibedeck" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/vibedeck/display-mode-thumb.webp" alt="" width="720" height="540" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>系統與裝置</span><span>2026</span></p>
+      <h3><a href="/projects/vibedeck">VibeDeck</a></h3>
+      <p class="card-summary">把家裡閒置的手機、平板和電子紙拿來當 Windows 真實延伸螢幕或資訊看板，內建主機監控與各家 AI 額度儀表板，也能直接從手機遠端操控電腦。</p>
+      <div class="status-list"><span class="status-chip">Public Release</span></div>
+      <div class="tag-list"><span>C# / .NET 8</span><span>WebRTC</span><span>Virtual Display Driver</span><span>PWA</span></div>
+      <a class="inline-link" href="/projects/vibedeck">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article></div>
+    </div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><p class="eyebrow">Contact</p><h2>如果這些經驗適合你的團隊，直接寫信給我。</h2></div><div class="contact-links"><a href="mailto:mabyes1@gmail.com">mabyes1@gmail.com</a><a href="https://www.linkedin.com/in/%E9%B5%AC%E5%B1%95-%E9%BB%83-7b164c4254/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/mabyes1" target="_blank" rel="noreferrer">GitHub</a></div></div></section>
+  </main><footer class="site-footer"><div class="shell"><span>© 2026 Ken Huang · 黃鵬展</span><span>@mabyes1</span></div></footer>
+  <script>
+    document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ken-theme',n)}catch{}}));
+    document.querySelectorAll('[data-filter-group]').forEach(g=>{const grid=document.querySelector(g.dataset.filterGroup);const cards=[...grid.querySelectorAll('[data-cat]')];g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const run=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.filter;cards.forEach(c=>{c.hidden=f!=='all'&&c.dataset.cat!==f})};if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return run();cards.forEach((c,i)=>c.style.viewTransitionName='card-'+i);document.startViewTransition(run).finished.finally(()=>cards.forEach(c=>c.style.viewTransitionName=''))}))});
+    (()=>{const nav=document.querySelector('.case-nav');if(!nav||!('IntersectionObserver'in window))return;const links=[...nav.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.hash==='#'+en.target.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});links.forEach(a=>{const s=document.getElementById(a.hash.slice(1));if(s)io.observe(s)})})();
+    (()=>{const links=[...document.querySelectorAll('[data-lightbox]')];if(!links.length)return;const d=document.createElement('dialog');d.className='lightbox era-noup';d.innerHTML='<figure><img alt=""><figcaption></figcaption></figure><p class="lightbox-count"></p>';document.body.append(d);const img=d.querySelector('img'),cap=d.querySelector('figcaption'),count=d.querySelector('.lightbox-count');let at=0;const show=i=>{at=(i+links.length)%links.length;const a=links[at];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.closest('figure').querySelector('figcaption')?.textContent||'';count.textContent=links.length>1?(at+1)+' / '+links.length:''};links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();show(i);d.showModal()}));d.addEventListener('click',()=>d.close());d.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')show(at+1);if(ev.key==='ArrowLeft')show(at-1)})})();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+  </script>
+</body>
+</html>

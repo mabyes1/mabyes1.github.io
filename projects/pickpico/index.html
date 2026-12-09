@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-TW" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="讓 AI 透過手邊的 Android 手機看現場、操作 App、跑程式，需要人出手時就地向旁邊的人求助。最初是黑客松得獎作品，賽後繼續補上遠端授權、手機執行環境與斷線恢復，變成日常可用的手機工具。">
+  
+  <link rel="canonical" href="https://mabyes1.github.io/projects/pickpico">
+  <link rel="alternate" hreflang="en" href="https://mabyes1.github.io/en/projects/pickpico">
+  <link rel="alternate" hreflang="x-default" href="https://mabyes1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PickPico｜黃鵬展">
+  <meta property="og:description" content="讓 AI 透過手邊的 Android 手機看現場、操作 App、跑程式，需要人出手時就地向旁邊的人求助。最初是黑客松得獎作品，賽後繼續補上遠端授權、手機執行環境與斷線恢復，變成日常可用的手機工具。">
+  <meta property="og:url" content="https://mabyes1.github.io/projects/pickpico">
+  <meta property="og:image" content="https://mabyes1.github.io/og.png">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PickPico｜黃鵬展">
+  <meta name="twitter:description" content="讓 AI 透過手邊的 Android 手機看現場、操作 App、跑程式，需要人出手時就地向旁邊的人求助。最初是黑客松得獎作品，賽後繼續補上遠端授權、手機執行環境與斷線恢復，變成日常可用的手機工具。">
+  <meta name="twitter:image" content="https://mabyes1.github.io/og.png">
+  <title>PickPico｜黃鵬展</title>
+  <script>try{const s=localStorage.getItem('ken-theme');const d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch{}</script>
+  <script>(function(){var E=['term','8bit','16bit','24bit','32bit','64bit','gpu'],d=document.documentElement,i=5;try{var s=localStorage,q=new URLSearchParams(location.search).get('era');if(q!==null){var k=E.indexOf(q);if(k<0)k=q==='modern'?5:q==='beyond'?6:/^[0-6]$/.test(q)?+q:-1;if(k>=0){s.setItem('ken-era',k);sessionStorage.setItem('ken-era-lock','1')}}s.removeItem('ken-era-auto');var v=s.getItem('ken-era');i=v===null?0:+v;if(!(i>=0&&i<E.length))i=0;if(i===0&&!sessionStorage.getItem('ken-booted'))d.classList.add('era-booting');if(+s.getItem('ken-gpu-level')>0)d.classList.add('gpu-lite')}catch(e){i=5}d.dataset.era=E[i]})()</script>
+  <script src="/assets/eras.js" defer></script>
+</head>
+<body class="">
+  <div class="era-boot" aria-hidden="true" data-name="黃鵬展 Ken Huang" data-role="AI 應用工程師 · Agent 平台 · 系統整合"><pre></pre><p class="era-boot-skip"></p></div>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><span class="brand-mark">KH</span><span class="brand-name">黃鵬展</span></a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a class="" href="/">履歷</a>
+        <a class="active" href="/projects">作品</a>
+        <a href="/resume-zh.pdf">PDF</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-control" href="/en/projects/pickpico" hreflang="en">EN</a>
+        <button class="icon-control" type="button" data-theme-toggle aria-label="切換深色模式">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3a9 9 0 1 0 9 9c0-.47-.04-.93-.1-1.38A7 7 0 0 1 13.38 3.1C12.93 3.04 12.47 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+      </div>
+    </div>
+  </header><main id="main" class="project-detail-main">
+    <header class="project-hero shell"><a class="back-link" href="/projects">← 全部作品</a>
+      <div class="project-hero-grid"><div><p class="card-kicker"><span>AI Agent 與 MCP</span></p><h1>PickPico</h1><p class="project-lead">讓 AI 透過手邊的 Android 手機看現場、操作 App、跑程式，需要人出手時就地向旁邊的人求助。最初是黑客松得獎作品，賽後繼續補上遠端授權、手機執行環境與斷線恢復，變成日常可用的手機工具。</p><div class="status-list"><span class="status-chip">SITCON 2026 · 3rd Place</span><span class="status-chip">Team Project</span></div><div class="hero-actions"><a class="button primary" href="https://github.com/mabyes1/PickPico" target="_blank" rel="noreferrer">Source / Docs ↗</a><a class="button secondary" href="https://mabyes1.github.io/PickPico/" target="_blank" rel="noreferrer">Showcase ↗</a></div></div><div class="project-hero-side"><figure class="detail-media"><img class="" src="/images/pickpico/car-headunit.webp" alt="裝在實車車機上的 PickPico：GPT 正在呼叫 app.launch 和 phone.status" width="1080" height="1150" fetchpriority="high"></figure><aside class="identity-card project-facts" aria-label="作品資訊"><dl>
+        <div><dt>年份</dt><dd>2026</dd></div>
+        <div><dt>類別</dt><dd>AI Agent 與 MCP</dd></div>
+        <div><dt>技術</dt><dd><div class="tag-list"><span>MCP</span><span>Android</span><span>Cloudflare Durable Objects</span><span>Cloudflare KV</span><span>ESP32-S3</span><span>Bluetooth</span><span>Human-in-the-loop</span></div></dd></div>
+      </dl></aside></div></div>
+      
+    </header>
+    <div class="shell case-study-grid"><nav class="case-nav" aria-label="本頁段落"><a href="#problem">Why</a><a href="#built">What I built</a><a href="#engineering">Engineering</a><a href="#role">Role &amp; AI</a><a href="#tradeoffs">Trade-offs</a><a href="#outcome">Outcome</a></nav><article class="case-study"><section id="problem"><p class="eyebrow">Why</p><h2>為什麼做</h2><p>AI 常卡在最後一哩：要看一眼設備面板、點沒有 API 的 App，或請旁邊的人補拍照片。與其另外裝硬體，不如直接用大家本來就帶著的手機，把觀察、操作、求助和接續執行串在一起。</p></section><section id="built"><p class="eyebrow">What I built</p><h2>我做了什麼</h2><ul class="bullets"><li>Android 感知與操作工具：相機、錄音、定位、通知、螢幕與 UI 操作；Core／Hyper Mode 依任務開啟所需權限。</li><li>HUMAN HELP 支援文字、選項、照片與現場拍攝回覆；Agent 收到回覆後接著做完任務。比賽版本另有 ESP32-S3 實體核准／拒絕控制器。</li><li>內建 Node.js Mobile runtime，讓 Agent 在 App 私有工作空間寫檔、跑程式與管理背景程序。</li><li>本機 MCP 與 Cloudflare Relay 遠端入口；遠端連線需經手機確認 OAuth 授權，PicoADB 提供經配對的裝置操作。</li></ul></section><section id="engineering"><p class="eyebrow">Engineering</p><h2>我碰到的工程問題</h2><ul class="bullets"><li>斷線後要分清楚「根本沒送出」還是「可能已經執行」：讀取可以重試，會改動手機狀態的操作不能因為逾時就盲目重送。</li><li>工具回傳的不只錯誤碼，還帶上下一步指引，讓 Agent 碰到缺權限、鎖屏或 ADB 離線時知道怎麼接續。</li><li>更新和授權修復會沿用裝置身分、配對與既有設定；日常開關、斷線重連都在我自己的手機上反覆測過。</li></ul></section><section id="role"><p class="eyebrow">Role &amp; AI</p><h2>我和 AI 怎麼分工</h2><p>系統架構、Android 端和 MCP／Relay 整合由我主導，搭配 AI coding agents 加速開發與除錯；權限何時開、斷線怎麼恢復，都在自己手機上反覆走過才拍板。</p></section><section id="tradeoffs"><p class="eyebrow">Trade-offs</p><h2>實測後推翻與取捨</h2><ul class="bullets"><li>權限全程走 Android 正規機制並由使用者當場核准，把安全邊界守在作業系統這一層。</li></ul></section><section id="outcome"><p class="eyebrow">Outcome</p><h2>成果</h2><p>拿下 FUTUREMODE × SITCON Hackathon 2026 第三名，原始碼與展示頁皆已公開。賽後持續用在手機工具操作，後來連 PicoCar 也是直接走這條手機 ADB 路徑裝進實車主機。10 月底在實車上讓 ChatGPT 透過它開導航、放 Spotify 歌單；11 月底車機上也裝了一份，成為第二個 MCP 節點。</p><div class="evidence-links"><a href="https://github.com/mabyes1/PickPico" target="_blank" rel="noreferrer">Source / Docs ↗</a><a href="https://mabyes1.github.io/PickPico/" target="_blank" rel="noreferrer">Showcase ↗</a></div></section></article></div>
+    <section class="shell gallery-section" aria-label="作品截圖"><div class="section-heading"><p class="eyebrow">Screens</p><h2>畫面</h2></div><div class="gallery"><figure class="shot"><a class="era-noup" href="/images/pickpico/oauth-confirm.webp" data-lightbox><img src="/images/pickpico/oauth-confirm-thumb.webp" alt="遠端 AI 要連線時，網頁顯示六位數，要在手機上確認同一組數字才放行。" width="720" height="641" loading="lazy" decoding="async"></a><figcaption>遠端 AI 要連線時，網頁顯示六位數，要在手機上確認同一組數字才放行。</figcaption></figure><figure class="shot tall"><a class="era-noup" href="/images/pickpico/settings.webp" data-lightbox><img src="/images/pickpico/settings-thumb.webp" alt="設定頁：操作核准方式、遠端連線和 ADB 配對狀態集中在一頁。" width="720" height="1560" loading="lazy" decoding="async"></a><figcaption>設定頁：操作核准方式、遠端連線和 ADB 配對狀態集中在一頁。</figcaption></figure></div></section>
+    <section class="section section-tinted related-section"><div class="shell">
+      <div class="section-heading-row"><div class="section-heading"><p class="eyebrow">Keep reading</p><h2>其他作品</h2></div><a class="inline-link" href="/projects">全部 22 個作品 <span aria-hidden="true" class="arrow">→</span></a></div>
+      <div class="project-grid"><article class="project-card compact has-media" data-cat="agent">
+    <a href="/projects/cli-monitor-v2" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/cli-monitor-v2/architecture.svg" alt="" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>AI Agent 與 MCP</span><span>2026</span></p>
+      <h3><a href="/projects/cli-monitor-v2">CLI Monitor v2</a></h3>
+      <p class="card-summary">我每天在用的 AI coding 控制台：把 Codex、Claude、OpenCode、PI、AGY 等 AI CLI 統一接到 Web、Discord 和 Telegram，人不在電腦前也能看畫面、下指令、處理異常。</p>
+      <div class="status-list"><span class="status-chip">Daily Use</span><span class="status-chip">Private</span></div>
+      <div class="tag-list"><span>TypeScript</span><span>Node.js</span><span>PTY</span><span>Discord</span></div>
+      <a class="inline-link" href="/projects/cli-monitor-v2">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="agent">
+    <a href="/projects/webcoding-harness" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/webcoding-harness/cover-thumb.webp" alt="" width="720" height="405" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>AI Agent 與 MCP</span><span>2026</span></p>
+      <h3><a href="/projects/webcoding-harness">WebCoding Harness</a></h3>
+      <p class="card-summary">讓網頁版 ChatGPT、Gemini、Claude 直接在我自己的電腦上做事：讀寫檔案、跑指令、用 Git、操作瀏覽器。前身是我每天在用的 Python 版 coding-tools-mcp；12 月改用官方 MCP SDK 以 TypeScript 重寫，開源成每個人都能裝在自己電腦上的版本。</p>
+      <div class="status-list"><span class="status-chip">Open Source</span><span class="status-chip">Daily Use</span></div>
+      <div class="tag-list"><span>TypeScript</span><span>Node.js</span><span>MCP SDK</span><span>OAuth</span></div>
+      <a class="inline-link" href="/projects/webcoding-harness">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="agent">
+    <a href="/projects/picocar" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/picocar/headunit-home-thumb.webp" alt="" width="720" height="432" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>AI Agent 與 MCP</span><span>2026</span></p>
+      <h3><a href="/projects/picocar">PicoCar</a></h3>
+      <p class="card-summary">幫自己的 Android 車機做桌面和 AI 助理，把導航、媒體、常用捷徑和 App 視窗整合在同一頁，車上助理跟外部 MCP 共用同一套控制能力。已裝上 Android 13 實車，也確認實體 HOME 鍵會回到 PicoCar。</p>
+      <div class="status-list"><span class="status-chip">Real Head-unit Install</span><span class="status-chip">In Development</span></div>
+      <div class="tag-list"><span>Android</span><span>Java</span><span>MCP</span><span>Accessibility Service</span></div>
+      <a class="inline-link" href="/projects/picocar">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article></div>
+    </div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><p class="eyebrow">Contact</p><h2>如果這些經驗適合你的團隊，直接寫信給我。</h2></div><div class="contact-links"><a href="mailto:mabyes1@gmail.com">mabyes1@gmail.com</a><a href="https://www.linkedin.com/in/%E9%B5%AC%E5%B1%95-%E9%BB%83-7b164c4254/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/mabyes1" target="_blank" rel="noreferrer">GitHub</a></div></div></section>
+  </main><footer class="site-footer"><div class="shell"><span>© 2026 Ken Huang · 黃鵬展</span><span>@mabyes1</span></div></footer>
+  <script>
+    document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ken-theme',n)}catch{}}));
+    document.querySelectorAll('[data-filter-group]').forEach(g=>{const grid=document.querySelector(g.dataset.filterGroup);const cards=[...grid.querySelectorAll('[data-cat]')];g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const run=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.filter;cards.forEach(c=>{c.hidden=f!=='all'&&c.dataset.cat!==f})};if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return run();cards.forEach((c,i)=>c.style.viewTransitionName='card-'+i);document.startViewTransition(run).finished.finally(()=>cards.forEach(c=>c.style.viewTransitionName=''))}))});
+    (()=>{const nav=document.querySelector('.case-nav');if(!nav||!('IntersectionObserver'in window))return;const links=[...nav.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.hash==='#'+en.target.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});links.forEach(a=>{const s=document.getElementById(a.hash.slice(1));if(s)io.observe(s)})})();
+    (()=>{const links=[...document.querySelectorAll('[data-lightbox]')];if(!links.length)return;const d=document.createElement('dialog');d.className='lightbox era-noup';d.innerHTML='<figure><img alt=""><figcaption></figcaption></figure><p class="lightbox-count"></p>';document.body.append(d);const img=d.querySelector('img'),cap=d.querySelector('figcaption'),count=d.querySelector('.lightbox-count');let at=0;const show=i=>{at=(i+links.length)%links.length;const a=links[at];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.closest('figure').querySelector('figcaption')?.textContent||'';count.textContent=links.length>1?(at+1)+' / '+links.length:''};links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();show(i);d.showModal()}));d.addEventListener('click',()=>d.close());d.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')show(at+1);if(ev.key==='ArrowLeft')show(at-1)})})();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+  </script>
+</body>
+</html>

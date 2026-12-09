@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-TW" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在瀏覽器裡玩的停車遊戲：three.js 畫的夜間 3D 停車場，副駕坐著由語言模型扮演的姊姊教練，看得到車子四周、會報距離、會唸人，也能打字或用說的回嘴。美國序章加台灣十章共 55 單，直接打開 index.html 就能離線玩。">
+  
+  <link rel="canonical" href="https://mabyes1.github.io/projects/night-convoy">
+  <link rel="alternate" hreflang="en" href="https://mabyes1.github.io/en/projects/night-convoy">
+  <link rel="alternate" hreflang="x-default" href="https://mabyes1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="夜航車隊：姊姊教你開車｜黃鵬展">
+  <meta property="og:description" content="在瀏覽器裡玩的停車遊戲：three.js 畫的夜間 3D 停車場，副駕坐著由語言模型扮演的姊姊教練，看得到車子四周、會報距離、會唸人，也能打字或用說的回嘴。美國序章加台灣十章共 55 單，直接打開 index.html 就能離線玩。">
+  <meta property="og:url" content="https://mabyes1.github.io/projects/night-convoy">
+  <meta property="og:image" content="https://mabyes1.github.io/og.png">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="夜航車隊：姊姊教你開車｜黃鵬展">
+  <meta name="twitter:description" content="在瀏覽器裡玩的停車遊戲：three.js 畫的夜間 3D 停車場，副駕坐著由語言模型扮演的姊姊教練，看得到車子四周、會報距離、會唸人，也能打字或用說的回嘴。美國序章加台灣十章共 55 單，直接打開 index.html 就能離線玩。">
+  <meta name="twitter:image" content="https://mabyes1.github.io/og.png">
+  <title>夜航車隊：姊姊教你開車｜黃鵬展</title>
+  <script>try{const s=localStorage.getItem('ken-theme');const d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'}catch{}</script>
+  <script>(function(){var E=['term','8bit','16bit','24bit','32bit','64bit','gpu'],d=document.documentElement,i=5;try{var s=localStorage,q=new URLSearchParams(location.search).get('era');if(q!==null){var k=E.indexOf(q);if(k<0)k=q==='modern'?5:q==='beyond'?6:/^[0-6]$/.test(q)?+q:-1;if(k>=0){s.setItem('ken-era',k);sessionStorage.setItem('ken-era-lock','1')}}s.removeItem('ken-era-auto');var v=s.getItem('ken-era');i=v===null?0:+v;if(!(i>=0&&i<E.length))i=0;if(i===0&&!sessionStorage.getItem('ken-booted'))d.classList.add('era-booting');if(+s.getItem('ken-gpu-level')>0)d.classList.add('gpu-lite')}catch(e){i=5}d.dataset.era=E[i]})()</script>
+  <script src="/assets/eras.js" defer></script>
+</head>
+<body class="">
+  <div class="era-boot" aria-hidden="true" data-name="黃鵬展 Ken Huang" data-role="AI 應用工程師 · Agent 平台 · 系統整合"><pre></pre><p class="era-boot-skip"></p></div>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/"><span class="brand-mark">KH</span><span class="brand-name">黃鵬展</span></a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a class="" href="/">履歷</a>
+        <a class="active" href="/projects">作品</a>
+        <a href="/resume-zh.pdf">PDF</a>
+      </nav>
+      <div class="header-actions">
+        <a class="text-control" href="/en/projects/night-convoy" hreflang="en">EN</a>
+        <button class="icon-control" type="button" data-theme-toggle aria-label="切換深色模式">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3a9 9 0 1 0 9 9c0-.47-.04-.93-.1-1.38A7 7 0 0 1 13.38 3.1C12.93 3.04 12.47 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+      </div>
+    </div>
+  </header><main id="main" class="project-detail-main">
+    <header class="project-hero shell"><a class="back-link" href="/projects">← 全部作品</a>
+      <div class="project-hero-grid"><div><p class="card-kicker"><span>互動與創作</span></p><h1>夜航車隊：姊姊教你開車</h1><p class="project-lead">在瀏覽器裡玩的停車遊戲：three.js 畫的夜間 3D 停車場，副駕坐著由語言模型扮演的姊姊教練，看得到車子四周、會報距離、會唸人，也能打字或用說的回嘴。美國序章加台灣十章共 55 單，直接打開 index.html 就能離線玩。</p><div class="status-list"><span class="status-chip">Browser Game</span><span class="status-chip">LLM Coach</span></div></div><div class="project-hero-side"><figure class="detail-media"><img class="" src="/images/night-convoy/title.webp" alt="《姊姊教你開車》標題畫面" width="1440" height="900" fetchpriority="high"></figure><aside class="identity-card project-facts" aria-label="作品資訊"><dl>
+        <div><dt>年份</dt><dd>2026</dd></div>
+        <div><dt>類別</dt><dd>互動與創作</dd></div>
+        <div><dt>技術</dt><dd><div class="tag-list"><span>three.js</span><span>WebGL2</span><span>WebAudio</span><span>Web Speech</span><span>Python</span><span>OpenAI / Anthropic SDK</span><span>ElevenLabs</span><span>esbuild</span></div></dd></div>
+      </dl></aside></div></div>
+      
+    </header>
+    <div class="shell case-study-grid"><nav class="case-nav" aria-label="本頁段落"><a href="#problem">Why</a><a href="#built">What I built</a><a href="#engineering">Engineering</a><a href="#role">Role &amp; AI</a><a href="#tradeoffs">Trade-offs</a><a href="#outcome">Outcome</a></nav><article class="case-study"><section id="problem"><p class="eyebrow">Why</p><h2>為什麼做</h2><p>停車難在抓距離：平面螢幕沒有雙眼的立體感，也沒有人在旁邊喊停。這個遊戲把「旁邊有人教」做出來：距離和角度由遊戲精準算好，怎麼講交給語言模型。</p></section><section id="built"><p class="eyebrow">What I built</p><h2>我做了什麼</h2><ul class="bullets"><li>低速自行車模型加 Ackermann 轉向；車內廣角、真實比例、追車、俯視四種視角，三面鏡子疊在真鏡子的位置，另有倒車顯影、雷達和環景。</li><li>AI 教練：遊戲每隔幾秒，或快撞到、交車、玩家說話時，把檔位、車速、方向盤、車身各部位離障礙物的距離和一張環景俯視圖送給模型；模型只負責怎麼講，再用瀏覽器語音念出來。</li><li>姊姊的小本本：你回她的話會整理成筆記，之後拿來翻舊帳。筆記有上限，只當資料、不當指令，電話、email、網址一律不記。</li><li>車庫經濟（存款、零件、車損、修理）；音效和音樂全用 WebAudio 即時合成，只有兩個配角的台詞用 ElevenLabs 預錄。</li></ul></section><section id="engineering"><p class="eyebrow">Engineering</p><h2>我碰到的工程問題</h2><ul class="bullets"><li>螢幕上看不出距離：96 度廣角讓車頭貼牆時看起來像還有 6、7 公尺。加了 54 度的真實比例視角、轉頭和探頭，再加一條離障礙物 80 公分內就亮起的車身感亮帶。</li><li>語言模型回話要兩三秒：快撞到時先喊寫死的台詞；警告和玩家的話可以插隊；回話到時已經換檔或開出 2 公尺，那句就丟掉。推理型模型要把 effort 設成 minimal，否則每句等很久，還可能把字數額度全花在思考上回空白。</li><li>three.js r187 只有 ES module，從檔案直接打開會被瀏覽器擋，所以用 esbuild 打包成傳統 script，維持離線可玩；新車加入前先跑模擬，確認每一條路線都過得去。</li></ul></section><section id="role"><p class="eyebrow">Role &amp; AI</p><h2>我和 AI 怎麼分工</h2><p>Codex 在 11 月 28 日做出第一版（俯視、50 單劇情），之後 Claude Code 接手 3D、車庫經濟、真實比例視角、AI 教練和 QA 腳本。車名一律虛構、預設用完整車模、姊姊像不像，這些由我決定。</p></section><section id="tradeoffs"><p class="eyebrow">Trade-offs</p><h2>實測後推翻與取捨</h2><ul class="bullets"><li>試過把姊姊做成真 3D 模型（SDF 建模、14 格表情），但遊戲裡看她的角度固定、只換表情，2.5D 就夠，3D 版 12 月 3 日暫停。</li><li>API key 只留在本機伺服器，區網朋友一起玩也拿不到；所有玩家合計有每分鐘呼叫上限。</li></ul></section><section id="outcome"><p class="eyebrow">Outcome</p><h2>成果</h2><p>11 月 28 日開始，11 天做出 55 單劇情和 5 台含內裝的車模（CC BY 4.0 授權）。Android 版暫停，原始碼在私人 repo。</p></section></article></div>
+    <section class="shell gallery-section" aria-label="作品截圖"><div class="section-heading"><p class="eyebrow">Screens</p><h2>畫面</h2></div><div class="gallery"><figure class="shot"><a class="era-noup" href="/images/night-convoy/sister.webp" data-lightbox><img src="/images/night-convoy/sister-thumb.webp" alt="轉頭看副駕：姊姊就是 AI 教練，右上角是她的即時對話。" width="720" height="450" loading="lazy" decoding="async"></a><figcaption>轉頭看副駕：姊姊就是 AI 教練，右上角是她的即時對話。</figcaption></figure><figure class="shot"><a class="era-noup" href="/images/night-convoy/cockpit.webp" data-lightbox><img src="/images/night-convoy/cockpit-thumb.webp" alt="車模內裝的駕駛艙視角，右側是車頭朝上的環景俯視。" width="720" height="450" loading="lazy" decoding="async"></a><figcaption>車模內裝的駕駛艙視角，右側是車頭朝上的環景俯視。</figcaption></figure><figure class="shot"><a class="era-noup" href="/images/night-convoy/chase.webp" data-lightbox><img src="/images/night-convoy/chase-thumb.webp" alt="台灣停車場的追車視角，車位與距離即時標示。" width="720" height="450" loading="lazy" decoding="async"></a><figcaption>台灣停車場的追車視角，車位與距離即時標示。</figcaption></figure><figure class="shot"><a class="era-noup" href="/images/night-convoy/top-view.webp" data-lightbox><img src="/images/night-convoy/top-view-thumb.webp" alt="俯視圖與路徑預判：照現在的方向盤再走多遠會碰到什麼。" width="720" height="450" loading="lazy" decoding="async"></a><figcaption>俯視圖與路徑預判：照現在的方向盤再走多遠會碰到什麼。</figcaption></figure><figure class="shot"><a class="era-noup" href="/images/night-convoy/reverse-camera.webp" data-lightbox><img src="/images/night-convoy/reverse-camera-thumb.webp" alt="倒車顯影直接顯示在車模的中控螢幕上。" width="720" height="450" loading="lazy" decoding="async"></a><figcaption>倒車顯影直接顯示在車模的中控螢幕上。</figcaption></figure><figure class="shot tall"><a class="era-noup" href="/images/night-convoy/wide-vs-real.webp" data-lightbox><img src="/images/night-convoy/wide-vs-real-thumb.webp" alt="同樣離牆的距離，廣角（左）和真實比例（右）看起來差多少。" width="720" height="791" loading="lazy" decoding="async"></a><figcaption>同樣離牆的距離，廣角（左）和真實比例（右）看起來差多少。</figcaption></figure><figure class="shot tall"><a class="era-noup" href="/images/night-convoy/sister-3d.webp" data-lightbox><img src="/images/night-convoy/sister-3d-thumb.webp" alt="暫停的 3D 姊姊：SDF 建模後轉網格，檢查各角度的坐姿。" width="720" height="778" loading="lazy" decoding="async"></a><figcaption>暫停的 3D 姊姊：SDF 建模後轉網格，檢查各角度的坐姿。</figcaption></figure></div></section>
+    <section class="section section-tinted related-section"><div class="shell">
+      <div class="section-heading-row"><div class="section-heading"><p class="eyebrow">Keep reading</p><h2>其他作品</h2></div><a class="inline-link" href="/projects">全部 22 個作品 <span aria-hidden="true" class="arrow">→</span></a></div>
+      <div class="project-grid"><article class="project-card compact has-media" data-cat="creative">
+    <a href="/projects/music-videos" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/music-videos/urging-oblivion-crow-thumb.webp" alt="" width="720" height="405" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>互動與創作</span><span>2026</span></p>
+      <h3><a href="/projects/music-videos">用程式碼做的 MV</a></h3>
+      <p class="card-summary">9 月底到 11 月底做的幾支 MV：畫面由程式算出來，搭配 AI 生成的素材，所有節奏同步都由資料驅動。其中一支是我打鼓的樂團 Urging Oblivion 泥洹之迫的台語金屬歌，整支用 Python 在顯示卡上一格一格畫出水墨。</p>
+      <div class="status-list"><span class="status-chip">Procedural Video</span><span class="status-chip">AI-assisted</span></div>
+      <div class="tag-list"><span>Python</span><span>PyTorch</span><span>NumPy</span><span>OpenCV</span></div>
+      <a class="inline-link" href="/projects/music-videos">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="creative">
+    <a href="/projects/resume-site" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/resume-site/gpu-thumb.webp" alt="" width="720" height="450" loading="lazy" decoding="async"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>互動與創作</span><span>2026</span></p>
+      <h3><a href="/projects/resume-site">這個網站：七個年代的履歷</a></h3>
+      <p class="card-summary">你正在看的這個網站。點任何連結或按鈕，畫面就從 1978 年的終端機往前升級一個年代：8-bit、16-bit、Win98、Web 2.0、現代，最後是用 WebGPU 粒子拼出 Hello, World 的 2026 年。每個年代都有自己的 Hello, World。</p>
+      <div class="status-list"><span class="status-chip">Live</span><span class="status-chip">WebGPU</span></div>
+      <div class="tag-list"><span>WebGPU</span><span>WGSL</span><span>WebGL</span><span>View Transitions</span></div>
+      <a class="inline-link" href="/projects/resume-site">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article><article class="project-card compact has-media" data-cat="systems">
+    <a href="/projects/esp32-doorbell" class="project-media" tabindex="-1" aria-hidden="true"><img src="/images/esp32-doorbell/dashboard-thumb.webp" alt="" width="720" height="775" loading="lazy" decoding="async" style="object-position:50% 0%"></a>
+    <div class="project-card-body">
+      <p class="card-kicker"><span>系統與裝置</span><span>2026</span></p>
+      <h3><a href="/projects/esp32-doorbell">ESP32-S3 門鈴管家</a></h3>
+      <p class="card-summary">一塊 ESP32-S3 接麥克風裝在門口，在板子上直接聽出門鈴聲：先發 Discord 文字通知，再補上戶外攝影機的照片。也認得垃圾車的音樂、能控制燈泡、用 WoL 叫醒 Home Assistant 主機，韌體走 Wi-Fi 更新；執行時不需要電腦或 HA。</p>
+      <div class="status-list"><span class="status-chip">Daily Use</span><span class="status-chip">On-device Audio</span></div>
+      <div class="tag-list"><span>ESP32-S3</span><span>C++</span><span>ESP-IDF</span><span>PlatformIO</span></div>
+      <a class="inline-link" href="/projects/esp32-doorbell">看細節 <span aria-hidden="true" class="arrow">→</span></a>
+    </div>
+  </article></div>
+    </div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><p class="eyebrow">Contact</p><h2>如果這些經驗適合你的團隊，直接寫信給我。</h2></div><div class="contact-links"><a href="mailto:mabyes1@gmail.com">mabyes1@gmail.com</a><a href="https://www.linkedin.com/in/%E9%B5%AC%E5%B1%95-%E9%BB%83-7b164c4254/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/mabyes1" target="_blank" rel="noreferrer">GitHub</a></div></div></section>
+  </main><footer class="site-footer"><div class="shell"><span>© 2026 Ken Huang · 黃鵬展</span><span>@mabyes1</span></div></footer>
+  <script>
+    document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ken-theme',n)}catch{}}));
+    document.querySelectorAll('[data-filter-group]').forEach(g=>{const grid=document.querySelector(g.dataset.filterGroup);const cards=[...grid.querySelectorAll('[data-cat]')];g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const run=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.filter;cards.forEach(c=>{c.hidden=f!=='all'&&c.dataset.cat!==f})};if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return run();cards.forEach((c,i)=>c.style.viewTransitionName='card-'+i);document.startViewTransition(run).finished.finally(()=>cards.forEach(c=>c.style.viewTransitionName=''))}))});
+    (()=>{const nav=document.querySelector('.case-nav');if(!nav||!('IntersectionObserver'in window))return;const links=[...nav.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.hash==='#'+en.target.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}),{rootMargin:'-35% 0px -60% 0px'});links.forEach(a=>{const s=document.getElementById(a.hash.slice(1));if(s)io.observe(s)})})();
+    (()=>{const links=[...document.querySelectorAll('[data-lightbox]')];if(!links.length)return;const d=document.createElement('dialog');d.className='lightbox era-noup';d.innerHTML='<figure><img alt=""><figcaption></figcaption></figure><p class="lightbox-count"></p>';document.body.append(d);const img=d.querySelector('img'),cap=d.querySelector('figcaption'),count=d.querySelector('.lightbox-count');let at=0;const show=i=>{at=(i+links.length)%links.length;const a=links[at];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.closest('figure').querySelector('figcaption')?.textContent||'';count.textContent=links.length>1?(at+1)+' / '+links.length:''};links.forEach((a,i)=>a.addEventListener('click',ev=>{ev.preventDefault();show(i);d.showModal()}));d.addEventListener('click',()=>d.close());d.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')show(at+1);if(ev.key==='ArrowLeft')show(at-1)})})();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+  </script>
+</body>
+</html>
